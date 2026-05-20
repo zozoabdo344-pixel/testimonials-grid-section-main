@@ -1,0 +1,145 @@
+:root {
+  --White: hsl(0, 0%, 100%);
+  --Grey-100: hsl(214, 17%, 92%);
+  --Grey-200: hsl(0, 0%, 81%);
+  --Grey-400: hsl(224, 10%, 45%);
+  --Grey-500: hsl(217, 19%, 35%);
+  --Dark-blue: hsl(219, 29%, 14%);
+  --Black: hsl(0, 0%, 7%);
+
+  --Purple-50: hsl(260, 100%, 95%);
+  --Purple-300: hsl(264, 82%, 80%);
+  --Purple-500: hsl(263, 55%, 52%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0; 
+}
+
+body {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  background-color: var(--Grey-100);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 4rem 2rem;
+  min-height: 100vh;
+  max-width: 375px;
+}
+
+.CSS-contianer {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.daniel-section {
+  background-color: var(--Purple-500);
+  color: var(--White);
+  padding: 2rem;
+  border-radius: 0.5rem;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.profile-pictur {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.author-info h2 {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--Grey-100);
+  
+}
+
+.author-info p {
+  font-size: 0.75rem;
+  color: var(--Grey-200);
+  line-height: 1.3rem;
+}
+
+.description {
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.paragraph {
+  font-size: 0.75rem;
+  line-height: 1.2rem;
+  color: var(--Grey-100);
+}
+
+.jonathan-section {
+  background-color: var(--Grey-500);
+  color: var(--White);
+  padding: 2rem;
+  border-radius: 0.5rem;
+}
+
+.jeanette-section {
+  background-color: var(--Dark-blue);
+  color: var(--White);
+  padding: 2rem;
+  border-radius: 0.5rem;
+}
+
+.patrick-section {
+  background-color: var(--Purple-300);
+  color: var(--White);
+  padding: 2rem;
+  border-radius: 0.5rem;
+}
+
+.kira-section {
+  background-color: var(--Grey-400);
+  color: var(--White);
+  padding: 2rem;
+  border-radius: 0.5rem;
+}
+
+@media (min-width: 950px) {
+  body {
+    max-width: 1110px; 
+    margin: 0 auto;   
+  }
+
+  .CSS-contianer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+
+  .daniel-section {
+    grid-column: span 2;
+  }
+
+  .jonathan-section {
+    grid-column: span 1;
+  }
+
+  .kira-section {
+    grid-column: 4;
+    grid-row: 1 / span 2;
+  }
+
+.jeanette-section {
+    grid-column: 1;
+  }
+
+  .patrick-section {
+    grid-column: span 2;
+  }
+
+}
